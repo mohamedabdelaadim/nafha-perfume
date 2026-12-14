@@ -8,6 +8,7 @@ Landing page for a fictional Gulf oud and perfume house. A scroll story through 
 
 ## Effects
 - A scroll-scrubbed 360 degree bottle turn (WebP image sequence from an AI-generated video, upscaled with Real-ESRGAN)
+- The liquid in the bottle is recoloured per scent by a small WebGL shader and one mask atlas, so no extra frame sets are downloaded
 - The whole page recolours per scent as you scroll
 - Word-by-word headings and a wordmark intro
 - Arabic and English with a full right-to-left layout; respects reduced motion

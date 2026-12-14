@@ -81,6 +81,11 @@ form [role=status]{color:var(--gold);min-height:1.6em}
 footer{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;padding-block:56px 32px}
 footer .big{font-size:clamp(4rem,14vw,11rem);line-height:1.2;color:var(--gold)}
 
+/* tablets: the panel gives up width so the words stay clear of it */
+@media(min-width:761px) and (max-width:1100px){
+  .turn{height:auto;width:min(40vw,calc(82svh*9/16))}
+  .copy{width:calc(100% - 40vw - 28px)}
+}
 @media(max-width:760px){
   .stage,[dir=rtl] .stage{--glow-x:50%}
   .turn{top:68px;translate:-50% 0;inset-inline:auto;left:50%;height:auto;width:min(calc(100% - 36px),calc((52svh - 68px)*.8));aspect-ratio:4/5}
